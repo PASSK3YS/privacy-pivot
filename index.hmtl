@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Pivot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Privacy Pivot</h1>
+        <p>Your guide to open-source and privacy-respecting tech alternatives.</p>
+    </header>
+    <main>
+        <section class="category-grid">
+            <a href="categories/browsers.html" class="category-card">
+                <h2>Web Browsers</h2>
+                <p>Alternatives to Chrome, Edge, and Safari.</p>
+            </a>
+            <a href="categories/cloud-storage.html" class="category-card">
+                <h2>Cloud Storage</h2>
+                <p>Alternatives to Google Drive and OneDrive.</p>
+            </a>
+            <a href="categories/email.html" class="category-card">
+                <h2>Email Services</h2>
+                <p>Alternatives to Gmail and Outlook.</p>
+            </a>
+            <a href="categories/password-managers.html" class="category-card">
+                <h2>Password Managers</h2>
+                <p>Alternatives to LastPass and 1Password.</p>
+            </a>
+        </section>
+    </main>
+</body>
+</html>

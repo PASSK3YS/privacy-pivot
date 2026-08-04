@@ -1,0 +1,112 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --card-bg: #f4f4f4;
+    --card-hover: #eaeaea;
+    --accent-color: #005f73;
+    --tag-bg: #005f7322;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-color: #121212;
+        --text-color: #e0e0e0;
+        --card-bg: #1e1e1e;
+        --card-hover: #2a2a2a;
+        --accent-color: #94d2bd;
+        --tag-bg: #94d2bd22;
+    }
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    padding: 2.5rem 1rem;
+    text-align: center;
+}
+
+header a.back-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+main {
+    padding: 2rem 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.category-card {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.category-card:hover {
+    background-color: var(--card-hover);
+    transform: translateY(-2px);
+}
+
+.category-card h2 {
+    margin-top: 0;
+    color: var(--accent-color);
+}
+
+.app-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.app-card {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.app-card h2 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.tag {
+    display: inline-block;
+    background-color: var(--tag-bg);
+    color: var(--accent-color);
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.app-card a {
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
