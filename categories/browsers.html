@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,27 +8,48 @@
 </head>
 <body>
     <header>
-        <nav><a href="../index.html" class="back-link">&larr; Back to Categories</a></nav>
-        <h1>Web Browsers</h1>
-        <p>Privacy-focused alternatives to Big Tech browsers.</p>
+        <nav>
+            <div class="nav-scroll">
+                <a href="../index.html" class="back-link">&larr; Back</a>
+                <a href="browsers.html" class="active">Browsers</a>
+                <a href="cloud-storage.html">Storage</a>
+            </div>
+            <button class="theme-toggle" id="theme-toggle">🌓</button>
+        </nav>
     </header>
+    
     <main>
-        <div class="app-list">
-            <article class="app-card">
-                <h2>LibreWolf</h2>
-                <span class="tag">Open Source</span>
-                <p>A community-driven fork of Firefox focused on privacy, security, and freedom from telemetry.</p>
+        <h1>Web Browsers</h1>
+        <p class="faded">Privacy-focused alternatives to Big Tech browsers.</p>
+        
+        <div class="rec-grid">
+            <div class="grid-item">
+                <h3>LibreWolf</h3>
+                <p class="meta">Open Source</p>
+                <p class="excerpt">A community-driven fork of Firefox focused on privacy, security, and freedom from telemetry.</p>
                 <p><strong>Replaces:</strong> Google Chrome, Microsoft Edge</p>
                 <a href="https://librewolf.net" target="_blank" rel="noopener noreferrer">Visit Website &rarr;</a>
-            </article>
-            <article class="app-card">
-                <h2>Mullvad Browser</h2>
-                <span class="tag">Open Source</span>
-                <p>A privacy-focused browser built in collaboration with the Tor Project to minimize fingerprinting and tracking.</p>
+            </div>
+            
+            <div class="grid-item">
+                <h3>Mullvad Browser</h3>
+                <p class="meta">Open Source</p>
+                <p class="excerpt">A privacy-focused browser built in collaboration with the Tor Project to minimize fingerprinting and tracking.</p>
                 <p><strong>Replaces:</strong> Google Chrome, Safari</p>
                 <a href="https://mullvad.net/en/browser" target="_blank" rel="noopener noreferrer">Visit Website &rarr;</a>
-            </article>
+            </div>
         </div>
     </main>
+
+    <script>
+        const toggleButton = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        toggleButton.addEventListener('click', () => {
+            const currentTheme = htmlElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            htmlElement.setAttribute('data-theme', newTheme);
+        });
+    </script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,28 +8,61 @@
 </head>
 <body>
     <header>
-        <h1>Privacy Pivot</h1>
-        <p>Your guide to open-source and privacy-respecting tech alternatives.</p>
+        <nav>
+            <div class="nav-scroll">
+                <a href="index.html" class="active">Home</a>
+                <a href="categories/browsers.html">Browsers</a>
+                <a href="categories/cloud-storage.html">Storage</a>
+                <a href="categories/email.html">Email</a>
+                <a href="categories/password-managers.html">Passwords</a>
+            </div>
+            <button class="theme-toggle" id="theme-toggle">🌓</button>
+        </nav>
     </header>
+    
     <main>
-        <section class="category-grid">
-            <a href="categories/browsers.html" class="category-card">
-                <h2>Web Browsers</h2>
+        <h1>Privacy Pivot</h1>
+        <p class="faded">Your guide to open-source and privacy-respecting tech alternatives.</p>
+        
+        <div class="grid-container">
+            <a href="categories/browsers.html" class="grid-item">
+                <h3>Web Browsers</h3>
                 <p>Alternatives to Chrome, Edge, and Safari.</p>
             </a>
-            <a href="categories/cloud-storage.html" class="category-card">
-                <h2>Cloud Storage</h2>
+            <a href="categories/cloud-storage.html" class="grid-item">
+                <h3>Cloud Storage</h3>
                 <p>Alternatives to Google Drive and OneDrive.</p>
             </a>
-            <a href="categories/email.html" class="category-card">
-                <h2>Email Services</h2>
+            <a href="categories/email.html" class="grid-item">
+                <h3>Email Services</h3>
                 <p>Alternatives to Gmail and Outlook.</p>
             </a>
-            <a href="categories/password-managers.html" class="category-card">
-                <h2>Password Managers</h2>
+            <a href="categories/password-managers.html" class="grid-item">
+                <h3>Password Managers</h3>
                 <p>Alternatives to LastPass and 1Password.</p>
             </a>
-        </section>
+        </div>
     </main>
+
+    <footer>
+        <div class="footer-card">
+            <div class="footer-content">
+                <p class="copyright">Privacy Pivot is Open Source</p>
+                <a href="https://github.com/PASSK3YS/privacy-pivot">Contribute on GitHub</a>
+            </div>
+            <div class="footer-big-text">Privacy Pivot</div>
+        </div>
+    </footer>
+
+    <script>
+        const toggleButton = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        toggleButton.addEventListener('click', () => {
+            const currentTheme = htmlElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            htmlElement.setAttribute('data-theme', newTheme);
+        });
+    </script>
 </body>
 </html>
